@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-29T03:41:08+05:30",
+ "asOf": "2026-12-29T04:01:19+05:30",
  "isSample": false,
  "source": "NSE and BSE public website data",
  "market": {
@@ -52,7 +52,17 @@
    },
    "allotmentDate": "2026-12-31",
    "listingDate": "2027-01-04",
-   "listingDateEstimated": true
+   "listingDateEstimated": true,
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 33.8,
+    "peerPe": 235.9,
+    "ronwPct": 32.87,
+    "patMarginPct": 14.35,
+    "debtToEquity": 0.44,
+    "revenueCagrPct": 47.0,
+    "source": "Read automatically from the offer document"
+   }
   },
   {
    "id": "nse-sfil",
@@ -93,7 +103,17 @@
    ],
    "allotmentDate": "2026-12-31",
    "listingDate": "2027-01-04",
-   "listingDateEstimated": true
+   "listingDateEstimated": true,
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 14.8,
+    "peerPe": 10.9,
+    "ronwPct": 20.02,
+    "patMarginPct": 2.4,
+    "debtToEquity": 0.92,
+    "revenueCagrPct": 42.2,
+    "source": "Read automatically from the offer document"
+   }
   },
   {
    "id": "nse-oswalcable",
@@ -137,7 +157,17 @@
    },
    "allotmentDate": "2026-12-31",
    "listingDate": "2027-01-04",
-   "listingDateEstimated": true
+   "listingDateEstimated": true,
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 69.3,
+    "peerPe": 36.1,
+    "ronwPct": 21.05,
+    "patMarginPct": 4.62,
+    "debtToEquity": 1.7,
+    "revenueCagrPct": 12.3,
+    "source": "Read automatically from the offer document"
+   }
   },
   {
    "id": "nse-conceptia",
@@ -176,7 +206,17 @@
    },
    "allotmentDate": "2026-12-31",
    "listingDate": "2027-01-04",
-   "listingDateEstimated": true
+   "listingDateEstimated": true,
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 9.5,
+    "peerPe": 119.9,
+    "ronwPct": 28.4,
+    "patMarginPct": 6.57,
+    "debtToEquity": 0.2,
+    "revenueCagrPct": 16.0,
+    "source": "Read automatically from the offer document"
+   }
   },
   {
    "id": "nse-supreet",
@@ -219,7 +259,14 @@
    },
    "allotmentDate": "2026-12-25",
    "listingDate": "2026-12-30",
-   "listingDateEstimated": true
+   "listingDateEstimated": true,
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 15.5,
+    "peerPe": 66.3,
+    "ronwPct": 21.91,
+    "source": "Read automatically from the offer document"
+   }
   },
   {
    "id": "nse-sde",
@@ -265,7 +312,14 @@
    },
    "allotmentDate": "2026-12-25",
    "listingDate": "2026-12-30",
-   "listingDateEstimated": true
+   "listingDateEstimated": true,
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 200.0,
+    "peerPe": 109.8,
+    "ronwPct": 19.47,
+    "source": "Read automatically from the offer document"
+   }
   },
   {
    "id": "nse-kbuild",
@@ -308,7 +362,14 @@
    },
    "allotmentDate": "2026-12-25",
    "listingDate": "2026-12-30",
-   "listingDateEstimated": true
+   "listingDateEstimated": true,
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 16.4,
+    "peerPe": 194.5,
+    "ronwPct": 30.73,
+    "source": "Read automatically from the offer document"
+   }
   },
   {
    "id": "nse-ecofuel",
@@ -344,7 +405,13 @@
    ],
    "allotmentDate": "2026-12-24",
    "listingDate": "2026-12-29",
-   "listingDateEstimated": false
+   "listingDateEstimated": false,
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 13.8,
+    "ronwPct": 14.8,
+    "source": "Read automatically from the offer document"
+   }
   },
   {
    "id": "nse-anjalilab",
@@ -392,6 +459,16 @@
    "listing": {
     "listPrice": 807.4,
     "closePrice": 837.35
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 40.2,
+    "peerPe": 24.5,
+    "ronwPct": 48.01,
+    "patMarginPct": 32.18,
+    "debtToEquity": 0.27,
+    "revenueCagrPct": 66.1,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -440,6 +517,13 @@
    "listing": {
     "listPrice": 166.0,
     "closePrice": 166.86
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 23.0,
+    "peerPe": 30.8,
+    "ronwPct": 29.16,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -488,6 +572,14 @@
    "listing": {
     "listPrice": 240.0,
     "closePrice": 242.0
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 78.8,
+    "peerPe": 46.0,
+    "ronwPct": 16.61,
+    "revenueCagrPct": 20.8,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -577,6 +669,14 @@
    "listing": {
     "listPrice": 509.0,
     "closePrice": 503.8
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 63.0,
+    "peerPe": 87.1,
+    "ronwPct": 24.87,
+    "patMarginPct": 13.73,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -625,6 +725,16 @@
    "listing": {
     "listPrice": 850.0,
     "closePrice": 974.0
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 69.8,
+    "peerPe": 44.8,
+    "ronwPct": 16.84,
+    "patMarginPct": 12.98,
+    "debtToEquity": 0.26,
+    "revenueCagrPct": -30.6,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -676,6 +786,13 @@
    "listing": {
     "listPrice": 112.0,
     "closePrice": 112.45
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 12.0,
+    "peerPe": 14.5,
+    "ronwPct": 15.63,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -723,6 +840,13 @@
    "listing": {
     "listPrice": 71.0,
     "closePrice": 73.39
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 17.4,
+    "peerPe": 20.8,
+    "ronwPct": 18.92,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -763,6 +887,13 @@
    "listing": {
     "listPrice": 180.0,
     "closePrice": 171.0
+   },
+   "rhpRead": true,
+   "financials": {
+    "peerPe": 28.3,
+    "patMarginPct": 24.46,
+    "revenueCagrPct": 16.2,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -807,6 +938,14 @@
    "listing": {
     "listPrice": 118.0,
     "closePrice": 123.9
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 9.3,
+    "ronwPct": 45.73,
+    "patMarginPct": 1.43,
+    "revenueCagrPct": 40.5,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -861,6 +1000,13 @@
    "listing": {
     "listPrice": 13.5,
     "closePrice": 14.68
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 20.6,
+    "peerPe": 55.4,
+    "ronwPct": 15.17,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -910,6 +1056,11 @@
    "listing": {
     "listPrice": 166.0,
     "closePrice": 178.07
+   },
+   "rhpRead": true,
+   "financials": {
+    "ronwPct": -67.05,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -959,6 +1110,13 @@
    "listing": {
     "listPrice": 530.05,
     "closePrice": 539.75
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 72.8,
+    "peerPe": 46.3,
+    "ronwPct": 28.07,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1009,6 +1167,13 @@
    "listing": {
     "listPrice": 177.95,
     "closePrice": 193.24
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 22.2,
+    "peerPe": 36.6,
+    "ronwPct": 14.95,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1059,6 +1224,13 @@
    "listing": {
     "listPrice": 325.0,
     "closePrice": 312.8
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 14.0,
+    "peerPe": 15.5,
+    "ronwPct": 11.25,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1111,6 +1283,13 @@
    "listing": {
     "listPrice": 129.8,
     "closePrice": 141.09
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 20.9,
+    "peerPe": 31.2,
+    "ronwPct": 10.2,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1154,6 +1333,13 @@
    "listing": {
     "listPrice": 105.9,
     "closePrice": 105.8
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 10.7,
+    "peerPe": 23.7,
+    "ronwPct": 41.89,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1203,6 +1389,13 @@
    "listing": {
     "listPrice": 227.0,
     "closePrice": 230.48
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 59.7,
+    "peerPe": 95.1,
+    "ronwPct": 20.91,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1250,6 +1443,16 @@
    "listing": {
     "listPrice": 270.0,
     "closePrice": 268.9
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 34.7,
+    "peerPe": 66.1,
+    "ronwPct": 17.36,
+    "patMarginPct": 3.64,
+    "debtToEquity": 0.62,
+    "revenueCagrPct": 29.9,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1290,7 +1493,8 @@
    "listing": {
     "listPrice": 81.0,
     "closePrice": 76.95
-   }
+   },
+   "rhpRead": true
   },
   {
    "id": "nse-sfabtech",
@@ -1333,7 +1537,8 @@
    "listing": {
     "listPrice": 79.95,
     "closePrice": 81.45
-   }
+   },
+   "rhpRead": true
   },
   {
    "id": "nse-gujvictory",
@@ -1381,6 +1586,16 @@
    "listing": {
     "listPrice": 152.0,
     "closePrice": 150.81
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 20.6,
+    "peerPe": 27.5,
+    "ronwPct": 37.19,
+    "patMarginPct": 6.11,
+    "debtToEquity": 0.3,
+    "revenueCagrPct": 26.4,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1430,6 +1645,14 @@
    "listing": {
     "listPrice": 173.9,
     "closePrice": 169.09
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 61.2,
+    "ronwPct": 26.63,
+    "patMarginPct": 4.46,
+    "revenueCagrPct": 32.9,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1478,6 +1701,15 @@
    "listing": {
     "listPrice": 700.0,
     "closePrice": 770.0
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 45.7,
+    "peerPe": 40.2,
+    "ronwPct": 62.28,
+    "patMarginPct": 22.94,
+    "revenueCagrPct": 29.8,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1518,6 +1750,13 @@
    "listing": {
     "listPrice": 114.0,
     "closePrice": 119.7
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 16.4,
+    "peerPe": 44.5,
+    "ronwPct": 51.57,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1568,6 +1807,13 @@
    "listing": {
     "listPrice": 480.0,
     "closePrice": 503.55
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 17.5,
+    "peerPe": 43.8,
+    "ronwPct": 7.47,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1617,6 +1863,13 @@
    "listing": {
     "listPrice": 945.0,
     "closePrice": 996.75
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 45.8,
+    "peerPe": 45.0,
+    "ronwPct": 25.21,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1665,6 +1918,12 @@
    "listing": {
     "listPrice": 112.1,
     "closePrice": 107.27
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 26.2,
+    "ronwPct": 17.28,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1712,6 +1971,13 @@
    "listing": {
     "listPrice": 77.0,
     "closePrice": 80.85
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 16.9,
+    "peerPe": 27.3,
+    "ronwPct": 22.19,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1759,6 +2025,14 @@
    "listing": {
     "listPrice": 172.0,
     "closePrice": 180.6
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 16.6,
+    "peerPe": 23.5,
+    "ronwPct": 20.98,
+    "revenueCagrPct": 20.0,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1803,6 +2077,12 @@
    "listing": {
     "listPrice": 200.0,
     "closePrice": 210.0
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 17.6,
+    "ronwPct": 17.79,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1843,6 +2123,13 @@
    "listing": {
     "listPrice": 99.9,
     "closePrice": 100.2
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 15.5,
+    "peerPe": 40.1,
+    "ronwPct": 47.13,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1891,6 +2178,13 @@
    "listing": {
     "listPrice": 192.0,
     "closePrice": 191.68
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 34.9,
+    "ronwPct": 17.35,
+    "revenueCagrPct": 22.7,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -1931,7 +2225,8 @@
    "listing": {
     "listPrice": 141.0,
     "closePrice": 133.95
-   }
+   },
+   "rhpRead": true
   },
   {
    "id": "nse-watrana",
@@ -1974,6 +2269,15 @@
    "listing": {
     "listPrice": 243.0,
     "closePrice": 251.0
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 8.4,
+    "peerPe": 46.4,
+    "ronwPct": 34.08,
+    "patMarginPct": 13.8,
+    "revenueCagrPct": 27.5,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -2026,6 +2330,13 @@
    "listing": {
     "listPrice": 134.0,
     "closePrice": 132.5
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 8.4,
+    "peerPe": 11.6,
+    "ronwPct": 53.77,
+    "source": "Read automatically from the offer document"
    }
   },
   {
@@ -2075,6 +2386,13 @@
    "listing": {
     "listPrice": 278.0,
     "closePrice": 277.85
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 24.6,
+    "peerPe": 20.1,
+    "ronwPct": 7.14,
+    "source": "Read automatically from the offer document"
    }
   }
  ]
