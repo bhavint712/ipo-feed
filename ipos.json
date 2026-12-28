@@ -1,0 +1,2081 @@
+{
+ "schemaVersion": 1,
+ "asOf": "2026-12-29T03:01:27+05:30",
+ "isSample": false,
+ "source": "NSE and BSE public website data",
+ "market": {
+  "nifty30dPct": -0.85,
+  "indiaVix": 12.95,
+  "recentListings": 10,
+  "recentPositivePct": 50.0
+ },
+ "ipos": [
+  {
+   "id": "nse-transline",
+   "symbol": "TRANSLINE",
+   "name": "Transline Technologies",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE",
+    "BSE"
+   ],
+   "openDate": "2026-12-28",
+   "closeDate": "2026-12-30",
+   "priceMin": 252.0,
+   "priceMax": 265.0,
+   "lotSize": 56,
+   "issueSizeCr": 429.07,
+   "freshIssueCr": 0.0,
+   "ofsCr": 429.07,
+   "leadManagers": [
+    "Motilal Oswal Investment Advisors Limited"
+   ],
+   "registrar": "Bigshare Services Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_TRANSLINE.zip",
+   "subscription": {
+    "qib": 0.66,
+    "nii": 5.23,
+    "bnii": 7.25,
+    "snii": 1.19,
+    "retail": 0.63,
+    "total": 1.63,
+    "asOf": "2026-12-28T17:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 128.72
+   },
+   "allotmentDate": "2026-12-31",
+   "listingDate": "2027-01-04",
+   "listingDateEstimated": true
+  },
+  {
+   "id": "nse-sfil",
+   "symbol": "SFIL",
+   "name": "Shriram Food Industry",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE",
+    "BSE"
+   ],
+   "openDate": "2026-12-28",
+   "closeDate": "2026-12-30",
+   "priceMin": 52.0,
+   "priceMax": 57.0,
+   "lotSize": 260,
+   "issueSizeCr": 150.48,
+   "freshIssueCr": 120.84,
+   "ofsCr": 29.64,
+   "leadManagers": [
+    "Choice Capital Advisors Private Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_SFIL.zip",
+   "subscription": {
+    "qib": 15.6,
+    "nii": 8.04,
+    "bnii": 11.53,
+    "snii": 1.06,
+    "retail": 0.48,
+    "total": 2.82,
+    "asOf": "2026-12-28T17:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "allotmentDate": "2026-12-31",
+   "listingDate": "2027-01-04",
+   "listingDateEstimated": true
+  },
+  {
+   "id": "nse-oswalcable",
+   "symbol": "OSWALCABLE",
+   "name": "Oswal Cables",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE",
+    "BSE"
+   ],
+   "openDate": "2026-12-28",
+   "closeDate": "2026-12-30",
+   "priceMin": 100.0,
+   "priceMax": 106.0,
+   "lotSize": 141,
+   "issueSizeCr": 435.0,
+   "freshIssueCr": 300.0,
+   "ofsCr": 135.0,
+   "leadManagers": [
+    "Pantomath Capital Advisors Private Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_OSWALCABLE.zip",
+   "subscription": {
+    "qib": 0.17,
+    "nii": 0.41,
+    "bnii": 0.36,
+    "snii": 0.52,
+    "retail": 0.56,
+    "total": 0.42,
+    "asOf": "2026-12-28T17:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 130.5
+   },
+   "allotmentDate": "2026-12-31",
+   "listingDate": "2027-01-04",
+   "listingDateEstimated": true
+  },
+  {
+   "id": "nse-conceptia",
+   "symbol": "CONCEPTIA",
+   "name": "Conceptia Technologies",
+   "segment": "sme",
+   "exchanges": [
+    "NSE SME"
+   ],
+   "openDate": "2026-12-28",
+   "closeDate": "2026-12-30",
+   "priceMin": 77.0,
+   "priceMax": 81.0,
+   "lotSize": 1600,
+   "issueSizeCr": 21.07,
+   "freshIssueCr": 21.07,
+   "ofsCr": 0.0,
+   "leadManagers": [
+    "GYR Capital Advisors Private Limited"
+   ],
+   "registrar": "Integrated Registry Management Services Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_CONCEPTIA.zip",
+   "subscription": {
+    "total": 34.46,
+    "applications": 15696,
+    "asOf": "2026-12-28T17:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 5.96
+   },
+   "allotmentDate": "2026-12-31",
+   "listingDate": "2027-01-04",
+   "listingDateEstimated": true
+  },
+  {
+   "id": "nse-supreet",
+   "symbol": "SUPREET",
+   "name": "Supreet Chemicals",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-22",
+   "closeDate": "2026-12-24",
+   "priceMin": 134.0,
+   "priceMax": 142.0,
+   "lotSize": 105,
+   "issueSizeCr": 400.0,
+   "freshIssueCr": 400.0,
+   "ofsCr": 0.0,
+   "leadManagers": [
+    "IIFL Capital Services Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_SUPREET.zip",
+   "subscription": {
+    "qib": 27.38,
+    "nii": 118.52,
+    "bnii": 141.46,
+    "snii": 72.63,
+    "retail": 18.94,
+    "total": 42.69,
+    "asOf": "2026-12-24T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 120.0
+   },
+   "allotmentDate": "2026-12-25",
+   "listingDate": "2026-12-30",
+   "listingDateEstimated": true
+  },
+  {
+   "id": "nse-sde",
+   "symbol": "SDE",
+   "name": "Sagar Defence Engineering",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-22",
+   "closeDate": "2026-12-24",
+   "priceMin": 93.0,
+   "priceMax": 98.0,
+   "lotSize": 153,
+   "issueSizeCr": 3409.5,
+   "freshIssueCr": 1200.0,
+   "ofsCr": 2209.5,
+   "leadManagers": [
+    "JM Financial Limited",
+    "IIFL Capital Services Limited",
+    "Kotak Mahindra Capital Company Limited",
+    "UBS Securities India Private Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_SDE.zip",
+   "subscription": {
+    "qib": 1.4,
+    "nii": 1.73,
+    "bnii": 1.35,
+    "snii": 2.49,
+    "retail": 2.81,
+    "total": 1.74,
+    "asOf": "2026-12-24T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 1508.27
+   },
+   "allotmentDate": "2026-12-25",
+   "listingDate": "2026-12-30",
+   "listingDateEstimated": true
+  },
+  {
+   "id": "nse-kbuild",
+   "symbol": "KBUILD",
+   "name": "Krishna Buildspace",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-22",
+   "closeDate": "2026-12-24",
+   "priceMin": 129.0,
+   "priceMax": 136.0,
+   "lotSize": 110,
+   "issueSizeCr": 134.64,
+   "freshIssueCr": 122.4,
+   "ofsCr": 12.24,
+   "leadManagers": [
+    "Mefcom Capital Markets Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_KBUILD.zip",
+   "subscription": {
+    "qib": 1.9,
+    "nii": 10.03,
+    "bnii": 7.95,
+    "snii": 14.2,
+    "retail": 7.65,
+    "total": 6.52,
+    "asOf": "2026-12-24T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 40.39
+   },
+   "allotmentDate": "2026-12-25",
+   "listingDate": "2026-12-30",
+   "listingDateEstimated": true
+  },
+  {
+   "id": "nse-ecofuel",
+   "symbol": "ECOFUEL",
+   "name": "Eco Fuel Systems (India)",
+   "segment": "sme",
+   "exchanges": [
+    "NSE SME"
+   ],
+   "openDate": "2026-12-21",
+   "closeDate": "2026-12-23",
+   "priceMin": 102.0,
+   "priceMax": 108.0,
+   "lotSize": 1200,
+   "issueSizeCr": 64.83,
+   "freshIssueCr": 64.83,
+   "ofsCr": 0.0,
+   "leadManagers": [
+    "Arihant Capital Markets Limited"
+   ],
+   "registrar": "Skyline Financial Services Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_ECOFUEL.zip",
+   "subscription": {
+    "total": 3.75,
+    "applications": 7471,
+    "asOf": "2026-12-23T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "allotmentDate": "2026-12-24",
+   "listingDate": "2026-12-30",
+   "listingDateEstimated": true
+  },
+  {
+   "id": "nse-anjalilab",
+   "symbol": "ANJALILAB",
+   "name": "Anjali Labtech",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-18",
+   "closeDate": "2026-12-22",
+   "priceMin": 512.0,
+   "priceMax": 539.0,
+   "lotSize": 27,
+   "issueSizeCr": 1100.0,
+   "freshIssueCr": 925.0,
+   "ofsCr": 175.0,
+   "leadManagers": [
+    "IIFL Capital Services Limited",
+    "Axis Capital Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_ANJALILAB.zip",
+   "subscription": {
+    "qib": 226.58,
+    "nii": 121.03,
+    "bnii": 127.28,
+    "snii": 108.53,
+    "retail": 25.2,
+    "total": 103.27,
+    "asOf": "2026-12-22T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 330.0
+   },
+   "allotmentDate": "2026-12-23",
+   "listingDate": "2026-12-28",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 807.4,
+    "closePrice": 837.35
+   }
+  },
+  {
+   "id": "nse-ujinpharma",
+   "symbol": "UJINPHARMA",
+   "name": "Ujin Pharma",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-17",
+   "closeDate": "2026-12-21",
+   "priceMin": 145.0,
+   "priceMax": 153.0,
+   "lotSize": 90,
+   "issueSizeCr": 293.02,
+   "freshIssueCr": 181.6,
+   "ofsCr": 111.42,
+   "leadManagers": [
+    "SMC Capitals Limited",
+    "Marwadi Chandarana Intermediaries Brokers Private Limited"
+   ],
+   "registrar": "KFin Technologies Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_UJINPHARMA.zip",
+   "subscription": {
+    "qib": 14.38,
+    "nii": 16.35,
+    "bnii": 16.92,
+    "snii": 15.22,
+    "retail": 4.16,
+    "total": 9.69,
+    "asOf": "2026-12-21T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 87.9
+   },
+   "allotmentDate": "2026-12-22",
+   "listingDate": "2026-12-24",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 166.0,
+    "closePrice": 166.86
+   }
+  },
+  {
+   "id": "nse-hotelpolo",
+   "symbol": "HOTELPOLO",
+   "name": "Hotel Polo Towers",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-17",
+   "closeDate": "2026-12-21",
+   "priceMin": 255.0,
+   "priceMax": 268.0,
+   "lotSize": 55,
+   "issueSizeCr": 418.0,
+   "freshIssueCr": 250.0,
+   "ofsCr": 168.0,
+   "leadManagers": [
+    "Equirus Capital Limited",
+    "Motilal Oswal Investment Advisors Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_HOTELPOLO.zip",
+   "subscription": {
+    "qib": 2.14,
+    "nii": 1.48,
+    "bnii": 2.11,
+    "snii": 0.22,
+    "retail": 0.35,
+    "total": 1.09,
+    "asOf": "2026-12-21T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 125.4
+   },
+   "allotmentDate": "2026-12-22",
+   "listingDate": "2026-12-24",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 240.0,
+    "closePrice": 242.0
+   }
+  },
+  {
+   "id": "nse-haritind",
+   "symbol": "HARITIND",
+   "name": "Harit Industries",
+   "segment": "sme",
+   "exchanges": [
+    "NSE SME"
+   ],
+   "openDate": "2026-12-17",
+   "closeDate": "2026-12-21",
+   "priceMin": 114.0,
+   "priceMax": 120.0,
+   "lotSize": 1200,
+   "issueSizeCr": 70.0,
+   "freshIssueCr": 70.0,
+   "ofsCr": 0.0,
+   "leadManagers": [
+    "Indorient Financial Services Limited"
+   ],
+   "registrar": "Bigshare Services Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_HARITIND.zip",
+   "subscription": {
+    "total": 4.01,
+    "applications": 3392,
+    "asOf": "2026-12-21T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "allotmentDate": "2026-12-22",
+   "listingDate": "2026-12-24",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 114.0,
+    "closePrice": 109.5
+   }
+  },
+  {
+   "id": "nse-carlindia",
+   "symbol": "CARLINDIA",
+   "name": "Carlsberg India",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-17",
+   "closeDate": "2026-12-21",
+   "priceMin": 404.0,
+   "priceMax": 425.0,
+   "lotSize": 35,
+   "issueSizeCr": 3672.8,
+   "freshIssueCr": 0.0,
+   "ofsCr": 3672.8,
+   "leadManagers": [
+    "Kotak Mahindra Capital Company Limited",
+    "Citigroup Global Markets India Private Limited",
+    "J.P. Morgan India Private Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_CARLINDIA.zip",
+   "subscription": {
+    "qib": 178.0,
+    "nii": 46.58,
+    "bnii": 53.71,
+    "snii": 32.31,
+    "retail": 7.84,
+    "total": 64.76,
+    "asOf": "2026-12-21T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 1101.84
+   },
+   "allotmentDate": "2026-12-22",
+   "listingDate": "2026-12-24",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 509.0,
+    "closePrice": 503.8
+   }
+  },
+  {
+   "id": "nse-applcontnr",
+   "symbol": "APPLCONTNR",
+   "name": "APPL Containers",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-17",
+   "closeDate": "2026-12-21",
+   "priceMin": 774.0,
+   "priceMax": 819.0,
+   "lotSize": 18,
+   "issueSizeCr": 306.72,
+   "freshIssueCr": 100.74,
+   "ofsCr": 205.98,
+   "leadManagers": [
+    "Cumulative Capital Private Limited",
+    "Shannon Advisors Private Limited"
+   ],
+   "registrar": "Bigshare Services Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_APPLCONTNR.zip",
+   "subscription": {
+    "qib": 12.43,
+    "nii": 11.86,
+    "bnii": 12.17,
+    "snii": 11.23,
+    "retail": 4.91,
+    "total": 8.55,
+    "asOf": "2026-12-21T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 92.01
+   },
+   "allotmentDate": "2026-12-22",
+   "listingDate": "2026-12-24",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 850.0,
+    "closePrice": 974.0
+   }
+  },
+  {
+   "id": "nse-svatantra",
+   "symbol": "SVATANTRA",
+   "name": "Svatantra Microfin",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-16",
+   "closeDate": "2026-12-18",
+   "priceMin": 104.0,
+   "priceMax": 110.0,
+   "lotSize": 136,
+   "issueSizeCr": 2115.0,
+   "freshIssueCr": 1365.0,
+   "ofsCr": 750.0,
+   "leadManagers": [
+    "Axis Capital Limited",
+    "Avendus Capital Private Limited",
+    "IIFL Capital Services Limited",
+    "Kotak Mahindra Capital Company Limited",
+    "SBI Capital Markets Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_SVATANTRA.zip",
+   "subscription": {
+    "qib": 5.06,
+    "nii": 1.59,
+    "bnii": 1.52,
+    "snii": 1.73,
+    "retail": 1.07,
+    "total": 2.31,
+    "asOf": "2026-12-18T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 630.87
+   },
+   "allotmentDate": "2026-12-21",
+   "listingDate": "2026-12-23",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 112.0,
+    "closePrice": 112.45
+   }
+  },
+  {
+   "id": "nse-sillverton",
+   "symbol": "SILLVERTON",
+   "name": "Sillverton Industries",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-16",
+   "closeDate": "2026-12-18",
+   "priceMin": 68.0,
+   "priceMax": 72.0,
+   "lotSize": 208,
+   "issueSizeCr": 425.0,
+   "freshIssueCr": 255.8,
+   "ofsCr": 169.2,
+   "leadManagers": [
+    "Pantomath Capital Advisors Private Limited"
+   ],
+   "registrar": "Bigshare Services Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_SILLVERTON.zip",
+   "subscription": {
+    "qib": 3.23,
+    "nii": 16.18,
+    "bnii": 17.55,
+    "snii": 13.45,
+    "retail": 6.09,
+    "total": 7.48,
+    "asOf": "2026-12-18T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 127.5
+   },
+   "allotmentDate": "2026-12-21",
+   "listingDate": "2026-12-23",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 71.0,
+    "closePrice": 73.39
+   }
+  },
+  {
+   "id": "nse-dasra",
+   "symbol": "DASRA",
+   "name": "Dasra Healthcare",
+   "segment": "sme",
+   "exchanges": [
+    "NSE SME"
+   ],
+   "openDate": "2026-12-15",
+   "closeDate": "2026-12-17",
+   "priceMin": 184.0,
+   "priceMax": 194.0,
+   "lotSize": 600,
+   "issueSizeCr": 72.75,
+   "freshIssueCr": 72.75,
+   "ofsCr": 0.0,
+   "leadManagers": [
+    "Mark Corporate Advisors Private Limited"
+   ],
+   "registrar": "Bigshare Services Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_DASRA.zip",
+   "subscription": {
+    "total": 2.08,
+    "applications": 4976,
+    "asOf": "2026-12-17T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "allotmentDate": "2026-12-18",
+   "listingDate": "2026-12-22",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 180.0,
+    "closePrice": 171.0
+   }
+  },
+  {
+   "id": "nse-add",
+   "symbol": "ADD",
+   "name": "Alps Digital Devices",
+   "segment": "sme",
+   "exchanges": [
+    "NSE SME"
+   ],
+   "openDate": "2026-12-15",
+   "closeDate": "2026-12-17",
+   "priceMin": 112.0,
+   "priceMax": 118.0,
+   "lotSize": 1200,
+   "issueSizeCr": 56.75,
+   "freshIssueCr": 56.75,
+   "ofsCr": 0.0,
+   "leadManagers": [
+    "Indcap Advisors Private Limited",
+    "Hem Securities Limited"
+   ],
+   "registrar": "Cameo Corporate Services Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_ADD.zip",
+   "subscription": {
+    "total": 20.44,
+    "applications": 13173,
+    "asOf": "2026-12-17T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 16.1
+   },
+   "allotmentDate": "2026-12-18",
+   "listingDate": "2026-12-22",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 118.0,
+    "closePrice": 123.9
+   }
+  },
+  {
+   "id": "nse-prismoyo",
+   "symbol": "PRISMOYO",
+   "name": "Oravel Stays",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-11",
+   "closeDate": "2026-12-15",
+   "priceMin": 12.0,
+   "priceMax": 13.0,
+   "lotSize": 1153,
+   "issueSizeCr": 3350.0,
+   "freshIssueCr": 3350.0,
+   "ofsCr": 0.0,
+   "leadManagers": [
+    "Axis Capital Limited",
+    "Citigroup Global Markets India Private Limited",
+    "Goldman Sachs (India) Securities Private Limited",
+    "ICICI Securities Limited",
+    "InCred Capital Financial Services Limited",
+    "Intensive Fiscal Services Private Limited",
+    "JM Financial Limited",
+    "SBI Capital Markets Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_PRISMOYO.zip",
+   "subscription": {
+    "qib": 1.58,
+    "nii": 1.46,
+    "bnii": 1.25,
+    "snii": 1.88,
+    "retail": 2.64,
+    "total": 1.74,
+    "asOf": "2026-12-15T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 1507.05
+   },
+   "allotmentDate": "2026-12-16",
+   "listingDate": "2026-12-18",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 13.5,
+    "closePrice": 14.68
+   }
+  },
+  {
+   "id": "nse-atomberg",
+   "symbol": "ATOMBERG",
+   "name": "Atomberg Technologies",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-11",
+   "closeDate": "2026-12-15",
+   "priceMin": 120.0,
+   "priceMax": 127.0,
+   "lotSize": 118,
+   "issueSizeCr": 1329.57,
+   "freshIssueCr": 425.0,
+   "ofsCr": 904.57,
+   "leadManagers": [
+    "ICICI Securities Limited",
+    "Avendus Capital Private Limited",
+    "IIFL Capital Services Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_ATOMBERG.zip",
+   "subscription": {
+    "qib": 143.61,
+    "nii": 146.41,
+    "bnii": 160.68,
+    "snii": 117.88,
+    "retail": 82.16,
+    "total": 132.55,
+    "asOf": "2026-12-15T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 596.41
+   },
+   "allotmentDate": "2026-12-16",
+   "listingDate": "2026-12-18",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 166.0,
+    "closePrice": 178.07
+   }
+  },
+  {
+   "id": "nse-lalbaba",
+   "symbol": "LALBABA",
+   "name": "Lalbaba Engineering",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-10",
+   "closeDate": "2026-12-14",
+   "priceMin": 400.0,
+   "priceMax": 422.0,
+   "lotSize": 35,
+   "issueSizeCr": 967.0,
+   "freshIssueCr": 680.0,
+   "ofsCr": 287.0,
+   "leadManagers": [
+    "IIFL Capital Services Limited",
+    "Motilal Oswal Investment Advisors Limited",
+    "Nuvama Wealth Management Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_LALBABA.zip",
+   "subscription": {
+    "qib": 141.11,
+    "nii": 67.08,
+    "bnii": 73.58,
+    "snii": 54.07,
+    "retail": 16.04,
+    "total": 62.71,
+    "asOf": "2026-12-14T17:42:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 290.1
+   },
+   "allotmentDate": "2026-12-15",
+   "listingDate": "2026-12-17",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 530.05,
+    "closePrice": 539.75
+   }
+  },
+  {
+   "id": "nse-fibe",
+   "symbol": "FIBE",
+   "name": "Social Worth Technologies",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-10",
+   "closeDate": "2026-12-14",
+   "priceMin": 170.0,
+   "priceMax": 179.0,
+   "lotSize": 83,
+   "issueSizeCr": 1418.39,
+   "freshIssueCr": 750.0,
+   "ofsCr": 668.39,
+   "leadManagers": [
+    "Kotak Mahindra Capital Company Limited",
+    "Axis Capital Limited",
+    "DAM Capital Advisors Limited",
+    "JM Financial Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_FIBE.zip",
+   "subscription": {
+    "qib": 7.37,
+    "nii": 2.09,
+    "bnii": 2.55,
+    "snii": 1.19,
+    "retail": 0.58,
+    "total": 2.79,
+    "asOf": "2026-12-14T17:42:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 424.32
+   },
+   "allotmentDate": "2026-12-15",
+   "listingDate": "2026-12-17",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 177.95,
+    "closePrice": 193.24
+   }
+  },
+  {
+   "id": "nse-veritasfin",
+   "symbol": "VERITASFIN",
+   "name": "Veritas Finance",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-09",
+   "closeDate": "2026-12-11",
+   "priceMin": 333.0,
+   "priceMax": 351.0,
+   "lotSize": 42,
+   "issueSizeCr": 1183.57,
+   "freshIssueCr": 900.0,
+   "ofsCr": 283.57,
+   "leadManagers": [
+    "ICICI Securities Limited",
+    "IIFL Capital Services Limited",
+    "JM Financial Limited",
+    "SBI Capital Markets Limited"
+   ],
+   "registrar": "KFin Technologies Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_VERITASFIN.zip",
+   "subscription": {
+    "qib": 3.07,
+    "nii": 0.53,
+    "bnii": 0.67,
+    "snii": 0.26,
+    "retail": 0.16,
+    "total": 1.06,
+    "asOf": "2026-12-11T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 355.07
+   },
+   "allotmentDate": "2026-12-14",
+   "listingDate": "2026-12-16",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 325.0,
+    "closePrice": 312.8
+   }
+  },
+  {
+   "id": "nse-incrdfin",
+   "symbol": "INCRDFIN",
+   "name": "InCred Holdings",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-09",
+   "closeDate": "2026-12-11",
+   "priceMin": 123.0,
+   "priceMax": 130.0,
+   "lotSize": 115,
+   "issueSizeCr": 1494.05,
+   "freshIssueCr": 750.0,
+   "ofsCr": 744.05,
+   "leadManagers": [
+    "IIFL Capital Services Limited",
+    "InCred Capital Financial Services Limited",
+    "Kotak Mahindra Capital Company Limited",
+    "Nomura Financial Advisory",
+    "Securities (India) Private Limited",
+    "UBS Securities India Private Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_INCRDFIN.zip",
+   "subscription": {
+    "qib": 13.05,
+    "nii": 1.77,
+    "bnii": 1.84,
+    "snii": 1.64,
+    "retail": 0.88,
+    "total": 4.41,
+    "asOf": "2026-12-11T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 445.21
+   },
+   "allotmentDate": "2026-12-14",
+   "listingDate": "2026-12-16",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 129.8,
+    "closePrice": 141.09
+   }
+  },
+  {
+   "id": "nse-acol",
+   "symbol": "ACOL",
+   "name": "Aditya Creative Ornaments",
+   "segment": "sme",
+   "exchanges": [
+    "NSE SME"
+   ],
+   "openDate": "2026-12-09",
+   "closeDate": "2026-12-11",
+   "priceMin": 101.0,
+   "priceMax": 106.0,
+   "lotSize": 1200,
+   "issueSizeCr": 55.08,
+   "freshIssueCr": 55.08,
+   "ofsCr": 0.0,
+   "leadManagers": [
+    "SVK Finvalue Advisors Private Limited"
+   ],
+   "registrar": "Integrated Registry Management Services Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_ACOL.zip",
+   "subscription": {
+    "total": 1.4,
+    "applications": 1120,
+    "asOf": "2026-12-11T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 6.27
+   },
+   "allotmentDate": "2026-12-14",
+   "listingDate": "2026-12-16",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 105.9,
+    "closePrice": 105.8
+   }
+  },
+  {
+   "id": "nse-milegears",
+   "symbol": "MILEGEARS",
+   "name": "Milestone Gears",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-08",
+   "closeDate": "2026-12-10",
+   "priceMin": 211.0,
+   "priceMax": 222.0,
+   "lotSize": 67,
+   "issueSizeCr": 975.0,
+   "freshIssueCr": 800.0,
+   "ofsCr": 175.0,
+   "leadManagers": [
+    "JM Financial Limited",
+    "AXIS Capital Limited",
+    "Motilal Oswal Investment Advisors Limited"
+   ],
+   "registrar": "KFin Technologies Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_MILEGEARS.zip",
+   "subscription": {
+    "qib": 2.72,
+    "nii": 0.29,
+    "bnii": 0.21,
+    "snii": 0.45,
+    "retail": 0.33,
+    "total": 1.01,
+    "asOf": "2026-12-10T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 292.5
+   },
+   "allotmentDate": "2026-12-11",
+   "listingDate": "2026-12-15",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 227.0,
+    "closePrice": 230.48
+   }
+  },
+  {
+   "id": "nse-mehtahitec",
+   "symbol": "MEHTAHITEC",
+   "name": "Mehta Hitech Industries",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-08",
+   "closeDate": "2026-12-10",
+   "priceMin": 225.0,
+   "priceMax": 240.0,
+   "lotSize": 60,
+   "issueSizeCr": 153.5,
+   "freshIssueCr": 153.5,
+   "ofsCr": 0.0,
+   "leadManagers": [
+    "Beeline Capital Advisors Private Limited"
+   ],
+   "registrar": "KFIN Technologies Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_MEHTAHITEC.zip",
+   "subscription": {
+    "qib": 65.14,
+    "nii": 227.9,
+    "bnii": 270.35,
+    "snii": 142.98,
+    "retail": 35.21,
+    "total": 82.93,
+    "asOf": "2026-12-10T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 45.19
+   },
+   "allotmentDate": "2026-12-11",
+   "listingDate": "2026-12-15",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 270.0,
+    "closePrice": 268.9
+   }
+  },
+  {
+   "id": "nse-yogiraj",
+   "symbol": "YOGIRAJ",
+   "name": "Yogiraj Powertech",
+   "segment": "sme",
+   "exchanges": [
+    "NSE SME"
+   ],
+   "openDate": "2026-12-07",
+   "closeDate": "2026-12-09",
+   "priceMin": 81.0,
+   "priceMax": 81.0,
+   "lotSize": 1600,
+   "issueSizeCr": 52.73,
+   "freshIssueCr": 52.73,
+   "ofsCr": 0.0,
+   "leadManagers": [
+    "Finshore Management Services Limited"
+   ],
+   "registrar": "Integrated Registry Management Services Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/PROSPECTUS_YOGIRAJ.zip",
+   "subscription": {
+    "total": 1.71,
+    "applications": 3095,
+    "asOf": "2026-12-09T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "allotmentDate": "2026-12-10",
+   "listingDate": "2026-12-14",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 81.0,
+    "closePrice": 76.95
+   }
+  },
+  {
+   "id": "nse-sfabtech",
+   "symbol": "SFABTECH",
+   "name": "Shreyas Fabtech",
+   "segment": "sme",
+   "exchanges": [
+    "NSE SME"
+   ],
+   "openDate": "2026-12-07",
+   "closeDate": "2026-12-09",
+   "priceMin": 66.0,
+   "priceMax": 70.0,
+   "lotSize": 2000,
+   "issueSizeCr": 40.4,
+   "freshIssueCr": 40.4,
+   "ofsCr": 0.0,
+   "leadManagers": [
+    "Gretex Corporate Services Limited"
+   ],
+   "registrar": "Mufg Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_SFABTECH.zip",
+   "subscription": {
+    "total": 7.22,
+    "applications": 4160,
+    "asOf": "2026-12-09T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 11.47
+   },
+   "allotmentDate": "2026-12-10",
+   "listingDate": "2026-12-14",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 79.95,
+    "closePrice": 81.45
+   }
+  },
+  {
+   "id": "nse-gujvictory",
+   "symbol": "GUJVICTORY",
+   "name": "Gujarat Victory Forgings",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-07",
+   "closeDate": "2026-12-09",
+   "priceMin": 142.0,
+   "priceMax": 152.0,
+   "lotSize": 98,
+   "issueSizeCr": 281.2,
+   "freshIssueCr": 98.8,
+   "ofsCr": 182.4,
+   "leadManagers": [
+    "Monarch Networth Capital Limited",
+    "Nirbhay Capital Services Private Limited"
+   ],
+   "registrar": "KFin Technologies Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_GUJVICTORY.zip",
+   "subscription": {
+    "qib": 1.45,
+    "nii": 5.9,
+    "bnii": 6.41,
+    "snii": 4.89,
+    "retail": 2.61,
+    "total": 2.98,
+    "asOf": "2026-12-09T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 84.36
+   },
+   "allotmentDate": "2026-12-10",
+   "listingDate": "2026-12-14",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 152.0,
+    "closePrice": 150.81
+   }
+  },
+  {
+   "id": "nse-travelplus",
+   "symbol": "TRAVELPLUS",
+   "name": "Travelstack Tech",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-04",
+   "closeDate": "2026-12-08",
+   "priceMin": 166.0,
+   "priceMax": 175.0,
+   "lotSize": 85,
+   "issueSizeCr": 662.65,
+   "freshIssueCr": 200.0,
+   "ofsCr": 462.65,
+   "leadManagers": [
+    "Motilal Oswal Investment Advisors Limited",
+    "IIFL Capital Services Limited",
+    "Nuvama Wealth Management Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_TRAVELPLUS.zip",
+   "subscription": {
+    "qib": 1.42,
+    "nii": 0.12,
+    "bnii": 0.09,
+    "snii": 0.17,
+    "retail": 0.82,
+    "total": 0.96,
+    "asOf": "2026-12-08T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 298.19
+   },
+   "allotmentDate": "2026-12-09",
+   "listingDate": "2026-12-11",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 173.9,
+    "closePrice": 169.09
+   }
+  },
+  {
+   "id": "nse-tmcindia",
+   "symbol": "TMCINDIA",
+   "name": "TMC Transformers (India)",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-04",
+   "closeDate": "2026-12-08",
+   "priceMin": 611.0,
+   "priceMax": 642.0,
+   "lotSize": 23,
+   "issueSizeCr": 550.0,
+   "freshIssueCr": 550.0,
+   "ofsCr": 0.0,
+   "leadManagers": [
+    "Anand Rathi Advisors Limited",
+    "Intensive Fiscal Services Private Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_TMCINDIA.zip",
+   "subscription": {
+    "qib": 1.88,
+    "nii": 5.07,
+    "bnii": 5.29,
+    "snii": 4.63,
+    "retail": 5.05,
+    "total": 3.32,
+    "asOf": "2026-12-08T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 246.6
+   },
+   "allotmentDate": "2026-12-09",
+   "listingDate": "2026-12-11",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 700.0,
+    "closePrice": 770.0
+   }
+  },
+  {
+   "id": "nse-sbtapes",
+   "symbol": "SBTAPES",
+   "name": "Shree Balajee Tapes and Packaging",
+   "segment": "sme",
+   "exchanges": [
+    "NSE SME"
+   ],
+   "openDate": "2026-12-04",
+   "closeDate": "2026-12-08",
+   "priceMin": 114.0,
+   "priceMax": 114.0,
+   "lotSize": 1200,
+   "issueSizeCr": 16.54,
+   "freshIssueCr": 16.54,
+   "ofsCr": 0.0,
+   "leadManagers": [
+    "Credora Partners Private Limited"
+   ],
+   "registrar": "Mas Services Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/PROSPECTUS_SBTAPES.zip",
+   "subscription": {
+    "total": 2.54,
+    "applications": 1439,
+    "asOf": "2026-12-08T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "allotmentDate": "2026-12-09",
+   "listingDate": "2026-12-11",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 114.0,
+    "closePrice": 119.7
+   }
+  },
+  {
+   "id": "nse-integris",
+   "symbol": "INTEGRIS",
+   "name": "Integris Medtech",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-04",
+   "closeDate": "2026-12-08",
+   "priceMin": 450.0,
+   "priceMax": 473.0,
+   "lotSize": 31,
+   "issueSizeCr": 1112.6,
+   "freshIssueCr": 600.0,
+   "ofsCr": 512.6,
+   "leadManagers": [
+    "ICICI Securities Limited",
+    "Axis Capital Limited",
+    "Citigroup Global Markets India Private Limited",
+    "IIFL Capital Services Limited"
+   ],
+   "registrar": "KFin Technologies Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_INTEGRIS.zip",
+   "subscription": {
+    "qib": 1.53,
+    "nii": 2.78,
+    "bnii": 2.65,
+    "snii": 3.04,
+    "retail": 1.95,
+    "total": 1.95,
+    "asOf": "2026-12-08T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 500.67
+   },
+   "allotmentDate": "2026-12-09",
+   "listingDate": "2026-12-11",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 480.0,
+    "closePrice": 503.55
+   }
+  },
+  {
+   "id": "nse-encube",
+   "symbol": "ENCUBE",
+   "name": "Encube Ethicals",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-03",
+   "closeDate": "2026-12-07",
+   "priceMin": 625.0,
+   "priceMax": 657.0,
+   "lotSize": 22,
+   "issueSizeCr": 2830.0,
+   "freshIssueCr": 0.0,
+   "ofsCr": 2830.0,
+   "leadManagers": [
+    "JM Financial Limited",
+    "Axis Capital Limited",
+    "Kotak Mahindra Capital Company Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_ENCUBE.zip",
+   "subscription": {
+    "qib": 226.36,
+    "nii": 63.06,
+    "bnii": 73.84,
+    "snii": 41.48,
+    "retail": 7.98,
+    "total": 81.84,
+    "asOf": "2026-12-07T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 846.6
+   },
+   "allotmentDate": "2026-12-08",
+   "listingDate": "2026-12-10",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 945.0,
+    "closePrice": 996.75
+   }
+  },
+  {
+   "id": "nse-swara",
+   "symbol": "SWARA",
+   "name": "Swara Baby Products",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-02",
+   "closeDate": "2026-12-04",
+   "priceMin": 105.0,
+   "priceMax": 111.0,
+   "lotSize": 135,
+   "issueSizeCr": 800.0,
+   "freshIssueCr": 500.0,
+   "ofsCr": 300.0,
+   "leadManagers": [
+    "JM Financial Limited",
+    "Avendus Capital Private Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_SWARA.zip",
+   "subscription": {
+    "qib": 1.6,
+    "nii": 0.31,
+    "bnii": 0.32,
+    "snii": 0.29,
+    "retail": 0.28,
+    "total": 0.66,
+    "asOf": "2026-12-04T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 239.62
+   },
+   "allotmentDate": "2026-12-07",
+   "listingDate": "2026-12-09",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 112.1,
+    "closePrice": 107.27
+   }
+  },
+  {
+   "id": "nse-monomark",
+   "symbol": "MONOMARK",
+   "name": "Monomark Engineering (India)",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-02",
+   "closeDate": "2026-12-04",
+   "priceMin": 60.0,
+   "priceMax": 65.0,
+   "lotSize": 225,
+   "issueSizeCr": 175.5,
+   "freshIssueCr": 175.5,
+   "ofsCr": 0.0,
+   "leadManagers": [
+    "Holani Consultants Private Limited"
+   ],
+   "registrar": "Bigshare Services Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_MONOMARK.zip",
+   "subscription": {
+    "qib": 133.27,
+    "nii": 270.71,
+    "bnii": 274.43,
+    "snii": 263.26,
+    "retail": 87.35,
+    "total": 139.82,
+    "asOf": "2026-12-04T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 52.59
+   },
+   "allotmentDate": "2026-12-07",
+   "listingDate": "2026-12-09",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 77.0,
+    "closePrice": 80.85
+   }
+  },
+  {
+   "id": "nse-matangi",
+   "symbol": "MATANGI",
+   "name": "Matangi Rubber",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-12-01",
+   "closeDate": "2026-12-03",
+   "priceMin": 163.0,
+   "priceMax": 172.0,
+   "lotSize": 87,
+   "issueSizeCr": 125.16,
+   "freshIssueCr": 99.1,
+   "ofsCr": 26.06,
+   "leadManagers": [
+    "Sarthi Capital Advisors Private Limited"
+   ],
+   "registrar": "Bigshare Services Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_MATANGI.zip",
+   "subscription": {
+    "qib": 166.19,
+    "nii": 527.15,
+    "bnii": 597.39,
+    "snii": 386.69,
+    "retail": 115.63,
+    "total": 218.26,
+    "asOf": "2026-12-03T18:57:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 37.55
+   },
+   "allotmentDate": "2026-12-04",
+   "listingDate": "2026-12-08",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 172.0,
+    "closePrice": 180.6
+   }
+  },
+  {
+   "id": "nse-ajpack",
+   "symbol": "AJPACK",
+   "name": "A J Packaging",
+   "segment": "sme",
+   "exchanges": [
+    "NSE SME"
+   ],
+   "openDate": "2026-12-01",
+   "closeDate": "2026-12-03",
+   "priceMin": 175.0,
+   "priceMax": 180.0,
+   "lotSize": 800,
+   "issueSizeCr": 54.0,
+   "freshIssueCr": 49.5,
+   "ofsCr": 4.5,
+   "leadManagers": [
+    "D",
+    "A Financial Service Private Limited"
+   ],
+   "registrar": "Mufg Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_AJPACK.zip",
+   "subscription": {
+    "total": 26.71,
+    "applications": 21618,
+    "asOf": "2026-12-03T18:57:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 15.12
+   },
+   "allotmentDate": "2026-12-04",
+   "listingDate": "2026-12-08",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 200.0,
+    "closePrice": 210.0
+   }
+  },
+  {
+   "id": "nse-airpro",
+   "symbol": "AIRPRO",
+   "name": "Airpro Technology India",
+   "segment": "sme",
+   "exchanges": [
+    "NSE SME"
+   ],
+   "openDate": "2026-11-27",
+   "closeDate": "2026-12-01",
+   "priceMin": 99.0,
+   "priceMax": 99.0,
+   "lotSize": 1200,
+   "issueSizeCr": 35.64,
+   "freshIssueCr": 28.91,
+   "ofsCr": 6.73,
+   "leadManagers": [
+    "Horizon Management Private Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/PROSPECTUS_AIRPRO.zip",
+   "subscription": {
+    "total": 1.76,
+    "applications": 2243,
+    "asOf": "2026-12-01T18:42:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "allotmentDate": "2026-12-02",
+   "listingDate": "2026-12-04",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 99.9,
+    "closePrice": 100.2
+   }
+  },
+  {
+   "id": "nse-foodlink",
+   "symbol": "FOODLINK",
+   "name": "Foodlink F&B Holdings (India)",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-11-26",
+   "closeDate": "2026-11-30",
+   "priceMin": 181.0,
+   "priceMax": 191.0,
+   "lotSize": 78,
+   "issueSizeCr": 360.76,
+   "freshIssueCr": 192.0,
+   "ofsCr": 168.76,
+   "leadManagers": [
+    "Equirus Capital Limited (formerly known as Equirus Capital Private Limited)",
+    "JM Financial Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_FOODLINK.zip",
+   "subscription": {
+    "qib": 1.78,
+    "nii": 2.89,
+    "bnii": 2.73,
+    "snii": 3.22,
+    "retail": 7.1,
+    "total": 3.08,
+    "asOf": "2026-11-30T18:57:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 162.34
+   },
+   "allotmentDate": "2026-12-01",
+   "listingDate": "2026-12-03",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 192.0,
+    "closePrice": 191.68
+   }
+  },
+  {
+   "id": "nse-shreesidhi",
+   "symbol": "SHREESIDHI",
+   "name": "Shree Siddhivinayak Greentech Industries",
+   "segment": "sme",
+   "exchanges": [
+    "NSE SME"
+   ],
+   "openDate": "2026-11-25",
+   "closeDate": "2026-11-27",
+   "priceMin": 130.0,
+   "priceMax": 142.0,
+   "lotSize": 1000,
+   "issueSizeCr": 93.66,
+   "freshIssueCr": 93.66,
+   "ofsCr": 0.0,
+   "leadManagers": [
+    "Erudore Capital Private Limited"
+   ],
+   "registrar": "Mas Services Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_SHREESIDHI.zip",
+   "subscription": {
+    "total": 1.65,
+    "applications": 3963,
+    "asOf": "2026-11-27T17:51:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "allotmentDate": "2026-11-30",
+   "listingDate": "2026-12-02",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 141.0,
+    "closePrice": 133.95
+   }
+  },
+  {
+   "id": "nse-watrana",
+   "symbol": "WATRANA",
+   "name": "Watrana Rentals",
+   "segment": "sme",
+   "exchanges": [
+    "NSE SME"
+   ],
+   "openDate": "2026-11-19",
+   "closeDate": "2026-11-23",
+   "priceMin": 232.0,
+   "priceMax": 245.0,
+   "lotSize": 600,
+   "issueSizeCr": 120.1,
+   "freshIssueCr": 120.1,
+   "ofsCr": 0.0,
+   "leadManagers": [
+    "Oneview Corporate Advisors Private Limited"
+   ],
+   "registrar": "Maashitla Securities Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_WATRANA.zip",
+   "subscription": {
+    "total": 139.76,
+    "applications": 194416,
+    "asOf": "2026-11-23T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 33.96
+   },
+   "allotmentDate": "2026-11-24",
+   "listingDate": "2026-11-27",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 243.0,
+    "closePrice": 251.0
+   }
+  },
+  {
+   "id": "nse-mahacoal",
+   "symbol": "MAHACOAL",
+   "name": "Mahanadi Coalfields",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-11-19",
+   "closeDate": "2026-11-23",
+   "priceMin": 129.0,
+   "priceMax": 136.0,
+   "lotSize": 110,
+   "issueSizeCr": 9000.97,
+   "freshIssueCr": 0.0,
+   "ofsCr": 9000.97,
+   "leadManagers": [
+    "SBI Capital Markets Limited",
+    "Axis Capital Limited",
+    "BOB Capital Markets Limited",
+    "IDBI Capital Markets",
+    "Securities Limited",
+    "IIFL Capital Services Limited"
+   ],
+   "registrar": "KFin Technologies Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_MAHACOAL.zip",
+   "subscription": {
+    "qib": 4.95,
+    "nii": 0.66,
+    "bnii": 0.62,
+    "snii": 0.75,
+    "retail": 0.46,
+    "total": 1.52,
+    "asOf": "2026-11-23T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 2295.25
+   },
+   "allotmentDate": "2026-11-24",
+   "listingDate": "2026-11-27",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 134.0,
+    "closePrice": 132.5
+   }
+  },
+  {
+   "id": "nse-crystalcp",
+   "symbol": "CRYSTALCP",
+   "name": "Crystal Crop Protection",
+   "segment": "mainboard",
+   "exchanges": [
+    "NSE"
+   ],
+   "openDate": "2026-11-18",
+   "closeDate": "2026-11-20",
+   "priceMin": 259.0,
+   "priceMax": 272.0,
+   "lotSize": 55,
+   "issueSizeCr": 455.71,
+   "freshIssueCr": 355.0,
+   "ofsCr": 100.71,
+   "leadManagers": [
+    "IIFL Capital Services Limited",
+    "DAM Capital Advisors Limited",
+    "Motilal Oswal Investment Advisors Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_CRYSTALCP.zip",
+   "subscription": {
+    "qib": 15.47,
+    "nii": 37.7,
+    "bnii": 43.49,
+    "snii": 26.11,
+    "retail": 9.28,
+    "total": 17.07,
+    "asOf": "2026-11-20T19:00:00+05:30"
+   },
+   "sources": [
+    {
+     "label": "NSE public issues",
+     "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    }
+   ],
+   "anchor": {
+    "amountCr": 135.96
+   },
+   "allotmentDate": "2026-11-23",
+   "listingDate": "2026-11-26",
+   "listingDateEstimated": false,
+   "listing": {
+    "listPrice": 278.0,
+    "closePrice": 277.85
+   }
+  }
+ ]
+}
