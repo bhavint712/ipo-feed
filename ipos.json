@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-29T04:23:49+05:30",
+ "asOf": "2026-12-29T04:50:37+05:30",
  "isSample": false,
  "source": "NSE and BSE public website data, with gaps filled from chittorgarh.com",
  "market": {
@@ -45,10 +45,6 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
-    },
-    {
-     "label": "Chittorgarh",
-     "url": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/"
     }
    ],
    "anchor": {
@@ -67,8 +63,15 @@
     "source": "Read automatically from the offer document"
    },
    "rhpRead": true,
+   "cgRead": true,
    "promoterPostPct": 52.81,
-   "cgRead": true
+   "gmp": {
+    "price": 6.0,
+    "pct": 2.26,
+    "source": "InvestorGain",
+    "high": 18.0,
+    "asOf": "2026-12-28T23:37:00+05:30"
+   }
   },
   {
    "id": "nse-sfil",
@@ -105,10 +108,6 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
-    },
-    {
-     "label": "Chittorgarh",
-     "url": "https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/"
     }
    ],
    "allotmentDate": "2026-12-31",
@@ -124,8 +123,15 @@
     "source": "Read automatically from the offer document"
    },
    "rhpRead": true,
+   "cgRead": true,
    "promoterPostPct": 74.9,
-   "cgRead": true
+   "gmp": {
+    "price": 4.0,
+    "pct": 7.02,
+    "source": "InvestorGain",
+    "high": 4.5,
+    "asOf": "2026-12-28T23:37:00+05:30"
+   }
   },
   {
    "id": "nse-oswalcable",
@@ -162,10 +168,6 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
-    },
-    {
-     "label": "Chittorgarh",
-     "url": "https://www.chittorgarh.com/ipo/oswal-cables-ipo/2677/"
     }
    ],
    "anchor": {
@@ -184,8 +186,15 @@
     "source": "Read automatically from the offer document"
    },
    "rhpRead": true,
+   "cgRead": true,
    "promoterPostPct": 75.04,
-   "cgRead": true
+   "gmp": {
+    "price": 3.0,
+    "pct": 2.83,
+    "source": "InvestorGain",
+    "high": 8.0,
+    "asOf": "2026-12-28T23:37:00+05:30"
+   }
   },
   {
    "id": "nse-conceptia",
@@ -217,10 +226,6 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
-    },
-    {
-     "label": "Chittorgarh",
-     "url": "https://www.chittorgarh.com/ipo/conceptia-technologies-ipo/3330/"
     }
    ],
    "anchor": {
@@ -239,8 +244,15 @@
     "source": "Read automatically from the offer document"
    },
    "rhpRead": true,
+   "cgRead": true,
    "promoterPostPct": 39.79,
-   "cgRead": true
+   "gmp": {
+    "price": 45.0,
+    "pct": 55.56,
+    "source": "InvestorGain",
+    "high": 50.0,
+    "asOf": "2026-12-28T23:37:00+05:30"
+   }
   },
   {
    "id": "nse-supreet",
@@ -299,7 +311,14 @@
     "revenueCagrPct": 30.8
    },
    "promoterPostPct": 52.32,
-   "cgRead": true
+   "cgRead": true,
+   "gmp": {
+    "price": 8.0,
+    "pct": 5.63,
+    "source": "InvestorGain",
+    "high": 15.0,
+    "asOf": "2026-12-28T23:37:00+05:30"
+   }
   },
   {
    "id": "nse-sde",
@@ -361,7 +380,14 @@
     "revenueCagrPct": 157.1
    },
    "promoterPostPct": 52.11,
-   "cgRead": true
+   "cgRead": true,
+   "gmp": {
+    "price": 0.5,
+    "pct": 0.51,
+    "source": "InvestorGain",
+    "high": 27.0,
+    "asOf": "2026-12-28T23:37:00+05:30"
+   }
   },
   {
    "id": "nse-kbuild",
@@ -420,7 +446,14 @@
     "revenueCagrPct": 21.9
    },
    "promoterPostPct": 71.23,
-   "cgRead": true
+   "cgRead": true,
+   "gmp": {
+    "price": 2.0,
+    "pct": 1.47,
+    "source": "InvestorGain",
+    "high": 7.0,
+    "asOf": "2026-12-28T23:37:00+05:30"
+   }
   },
   {
    "id": "cg-3263",
@@ -459,6 +492,13 @@
     "issuePe": 11.3,
     "revenueCagrPct": 74.1,
     "source": "From Chittorgarh"
+   },
+   "gmp": {
+    "price": 0.0,
+    "pct": 0.0,
+    "source": "InvestorGain",
+    "high": 0.0,
+    "asOf": "2026-12-28T23:36:00+05:30"
    }
   },
   {
@@ -501,6 +541,13 @@
     "issuePe": 13.8,
     "ronwPct": 14.8,
     "source": "Read automatically from the offer document"
+   },
+   "gmp": {
+    "price": 3.0,
+    "pct": 2.78,
+    "source": "InvestorGain",
+    "high": 23.0,
+    "asOf": "2026-12-28T23:37:00+05:30"
    }
   },
   {
