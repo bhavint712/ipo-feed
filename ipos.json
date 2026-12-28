@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-29T03:01:27+05:30",
+ "asOf": "2026-12-29T03:41:08+05:30",
  "isSample": false,
  "source": "NSE and BSE public website data",
  "market": {
@@ -343,8 +343,8 @@
     }
    ],
    "allotmentDate": "2026-12-24",
-   "listingDate": "2026-12-30",
-   "listingDateEstimated": true
+   "listingDate": "2026-12-29",
+   "listingDateEstimated": false
   },
   {
    "id": "nse-anjalilab",
