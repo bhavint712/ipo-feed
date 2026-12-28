@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-29T04:01:19+05:30",
+ "asOf": "2026-12-29T04:23:49+05:30",
  "isSample": false,
- "source": "NSE and BSE public website data",
+ "source": "NSE and BSE public website data, with gaps filled from chittorgarh.com",
  "market": {
   "nifty30dPct": -0.85,
   "indiaVix": 12.95,
@@ -45,6 +45,10 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    },
+    {
+     "label": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/"
     }
    ],
    "anchor": {
@@ -53,7 +57,6 @@
    "allotmentDate": "2026-12-31",
    "listingDate": "2027-01-04",
    "listingDateEstimated": true,
-   "rhpRead": true,
    "financials": {
     "issuePe": 33.8,
     "peerPe": 235.9,
@@ -62,7 +65,10 @@
     "debtToEquity": 0.44,
     "revenueCagrPct": 47.0,
     "source": "Read automatically from the offer document"
-   }
+   },
+   "rhpRead": true,
+   "promoterPostPct": 52.81,
+   "cgRead": true
   },
   {
    "id": "nse-sfil",
@@ -99,12 +105,15 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    },
+    {
+     "label": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/"
     }
    ],
    "allotmentDate": "2026-12-31",
    "listingDate": "2027-01-04",
    "listingDateEstimated": true,
-   "rhpRead": true,
    "financials": {
     "issuePe": 14.8,
     "peerPe": 10.9,
@@ -113,7 +122,10 @@
     "debtToEquity": 0.92,
     "revenueCagrPct": 42.2,
     "source": "Read automatically from the offer document"
-   }
+   },
+   "rhpRead": true,
+   "promoterPostPct": 74.9,
+   "cgRead": true
   },
   {
    "id": "nse-oswalcable",
@@ -150,6 +162,10 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    },
+    {
+     "label": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/oswal-cables-ipo/2677/"
     }
    ],
    "anchor": {
@@ -158,7 +174,6 @@
    "allotmentDate": "2026-12-31",
    "listingDate": "2027-01-04",
    "listingDateEstimated": true,
-   "rhpRead": true,
    "financials": {
     "issuePe": 69.3,
     "peerPe": 36.1,
@@ -167,7 +182,10 @@
     "debtToEquity": 1.7,
     "revenueCagrPct": 12.3,
     "source": "Read automatically from the offer document"
-   }
+   },
+   "rhpRead": true,
+   "promoterPostPct": 75.04,
+   "cgRead": true
   },
   {
    "id": "nse-conceptia",
@@ -199,6 +217,10 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    },
+    {
+     "label": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/conceptia-technologies-ipo/3330/"
     }
    ],
    "anchor": {
@@ -207,7 +229,6 @@
    "allotmentDate": "2026-12-31",
    "listingDate": "2027-01-04",
    "listingDateEstimated": true,
-   "rhpRead": true,
    "financials": {
     "issuePe": 9.5,
     "peerPe": 119.9,
@@ -216,7 +237,10 @@
     "debtToEquity": 0.2,
     "revenueCagrPct": 16.0,
     "source": "Read automatically from the offer document"
-   }
+   },
+   "rhpRead": true,
+   "promoterPostPct": 39.79,
+   "cgRead": true
   },
   {
    "id": "nse-supreet",
@@ -252,12 +276,16 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    },
+    {
+     "label": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/"
     }
    ],
    "anchor": {
     "amountCr": 120.0
    },
-   "allotmentDate": "2026-12-25",
+   "allotmentDate": "2026-12-28",
    "listingDate": "2026-12-30",
    "listingDateEstimated": true,
    "rhpRead": true,
@@ -265,8 +293,13 @@
     "issuePe": 15.5,
     "peerPe": 66.3,
     "ronwPct": 21.91,
-    "source": "Read automatically from the offer document"
-   }
+    "source": "Read automatically from the offer document; some figures from Chittorgarh",
+    "patMarginPct": 13.99,
+    "debtToEquity": 0.66,
+    "revenueCagrPct": 30.8
+   },
+   "promoterPostPct": 52.32,
+   "cgRead": true
   },
   {
    "id": "nse-sde",
@@ -305,12 +338,16 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    },
+    {
+     "label": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/"
     }
    ],
    "anchor": {
     "amountCr": 1508.27
    },
-   "allotmentDate": "2026-12-25",
+   "allotmentDate": "2026-12-28",
    "listingDate": "2026-12-30",
    "listingDateEstimated": true,
    "rhpRead": true,
@@ -318,8 +355,13 @@
     "issuePe": 200.0,
     "peerPe": 109.8,
     "ronwPct": 19.47,
-    "source": "Read automatically from the offer document"
-   }
+    "source": "Read automatically from the offer document; some figures from Chittorgarh",
+    "patMarginPct": 34.53,
+    "debtToEquity": 0.18,
+    "revenueCagrPct": 157.1
+   },
+   "promoterPostPct": 52.11,
+   "cgRead": true
   },
   {
    "id": "nse-kbuild",
@@ -355,12 +397,16 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    },
+    {
+     "label": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/"
     }
    ],
    "anchor": {
     "amountCr": 40.39
    },
-   "allotmentDate": "2026-12-25",
+   "allotmentDate": "2026-12-28",
    "listingDate": "2026-12-30",
    "listingDateEstimated": true,
    "rhpRead": true,
@@ -368,7 +414,51 @@
     "issuePe": 16.4,
     "peerPe": 194.5,
     "ronwPct": 30.73,
-    "source": "Read automatically from the offer document"
+    "source": "Read automatically from the offer document; some figures from Chittorgarh",
+    "patMarginPct": 9.76,
+    "debtToEquity": 0.95,
+    "revenueCagrPct": 21.9
+   },
+   "promoterPostPct": 71.23,
+   "cgRead": true
+  },
+  {
+   "id": "cg-3263",
+   "name": "Maharaja Polyfab",
+   "segment": "sme",
+   "exchanges": [
+    "BSE SME"
+   ],
+   "listingDateEstimated": true,
+   "sources": [
+    {
+     "label": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/maharaja-polyfab-ipo/3263/"
+    }
+   ],
+   "openDate": "2026-12-22",
+   "closeDate": "2026-12-24",
+   "allotmentDate": "2026-12-28",
+   "listingDate": "2026-12-30",
+   "priceMin": 84.0,
+   "priceMax": 84.0,
+   "lotSize": 1600,
+   "issueSizeCr": 47.47,
+   "freshIssueCr": 38.06,
+   "ofsCr": 9.41,
+   "promoterPostPct": 60.31,
+   "subscription": {
+    "nii": 0.8,
+    "retail": 1.83,
+    "total": 1.32
+   },
+   "financials": {
+    "ronwPct": 50.62,
+    "debtToEquity": 1.58,
+    "patMarginPct": 18.98,
+    "issuePe": 11.3,
+    "revenueCagrPct": 74.1,
+    "source": "From Chittorgarh"
    }
   },
   {
@@ -506,6 +596,10 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    },
+    {
+     "label": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/"
     }
    ],
    "anchor": {
@@ -523,8 +617,13 @@
     "issuePe": 23.0,
     "peerPe": 30.8,
     "ronwPct": 29.16,
-    "source": "Read automatically from the offer document"
-   }
+    "source": "Read automatically from the offer document; some figures from Chittorgarh",
+    "patMarginPct": 2.04,
+    "debtToEquity": 1.63,
+    "revenueCagrPct": 21.5
+   },
+   "promoterPostPct": 61.24,
+   "cgRead": true
   },
   {
    "id": "nse-hotelpolo",
@@ -561,6 +660,10 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    },
+    {
+     "label": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/"
     }
    ],
    "anchor": {
@@ -579,8 +682,12 @@
     "peerPe": 46.0,
     "ronwPct": 16.61,
     "revenueCagrPct": 20.8,
-    "source": "Read automatically from the offer document"
-   }
+    "source": "Read automatically from the offer document; some figures from Chittorgarh",
+    "patMarginPct": 15.8,
+    "debtToEquity": 0.55
+   },
+   "promoterPostPct": 76.79,
+   "cgRead": true
   },
   {
    "id": "nse-haritind",
@@ -612,6 +719,10 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    },
+    {
+     "label": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/"
     }
    ],
    "allotmentDate": "2026-12-22",
@@ -620,7 +731,19 @@
    "listing": {
     "listPrice": 114.0,
     "closePrice": 109.5
-   }
+   },
+   "rhpRead": true,
+   "financials": {
+    "issuePe": 12.0,
+    "peerPe": 19.8,
+    "ronwPct": 27.42,
+    "patMarginPct": 10.06,
+    "debtToEquity": 1.25,
+    "revenueCagrPct": 8.8,
+    "source": "Read automatically from the offer document"
+   },
+   "promoterPostPct": 67.88,
+   "cgRead": true
   },
   {
    "id": "nse-carlindia",
@@ -658,6 +781,10 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    },
+    {
+     "label": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/"
     }
    ],
    "anchor": {
@@ -676,8 +803,12 @@
     "peerPe": 87.1,
     "ronwPct": 24.87,
     "patMarginPct": 13.73,
-    "source": "Read automatically from the offer document"
-   }
+    "source": "Read automatically from the offer document; some figures from Chittorgarh",
+    "debtToEquity": 0.01,
+    "revenueCagrPct": 4.8
+   },
+   "promoterPostPct": 85.0,
+   "cgRead": true
   },
   {
    "id": "nse-applcontnr",
@@ -714,6 +845,10 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    },
+    {
+     "label": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/"
     }
    ],
    "anchor": {
@@ -735,7 +870,9 @@
     "debtToEquity": 0.26,
     "revenueCagrPct": -30.6,
     "source": "Read automatically from the offer document"
-   }
+   },
+   "promoterPostPct": 71.4,
+   "cgRead": true
   },
   {
    "id": "nse-svatantra",
@@ -2115,6 +2252,10 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    },
+    {
+     "label": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/airpro-technology-ipo/3161/"
     }
    ],
    "allotmentDate": "2026-12-02",
@@ -2129,8 +2270,13 @@
     "issuePe": 15.5,
     "peerPe": 40.1,
     "ronwPct": 47.13,
-    "source": "Read automatically from the offer document"
-   }
+    "source": "Read automatically from the offer document; some figures from Chittorgarh",
+    "patMarginPct": 15.56,
+    "debtToEquity": 0.38,
+    "revenueCagrPct": 33.3
+   },
+   "promoterPostPct": 69.81,
+   "cgRead": true
   },
   {
    "id": "nse-foodlink",
