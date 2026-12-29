@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-29T04:50:37+05:30",
+ "asOf": "2026-12-29T13:48:56+05:30",
  "isSample": false,
  "source": "NSE and BSE public website data, with gaps filled from chittorgarh.com",
  "market": {
-  "nifty30dPct": -0.85,
-  "indiaVix": 12.95,
+  "nifty30dPct": -1.57,
+  "indiaVix": 13.17,
   "recentListings": 10,
   "recentPositivePct": 50.0
  },
@@ -33,13 +33,13 @@
    "registrar": "Bigshare Services Private Limited",
    "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_TRANSLINE.zip",
    "subscription": {
-    "qib": 0.66,
-    "nii": 5.23,
-    "bnii": 7.25,
-    "snii": 1.19,
-    "retail": 0.63,
-    "total": 1.63,
-    "asOf": "2026-12-28T17:00:00+05:30"
+    "qib": 0.67,
+    "nii": 7.42,
+    "bnii": 9.56,
+    "snii": 3.14,
+    "retail": 1.71,
+    "total": 2.63,
+    "asOf": "2026-12-29T13:48:00+05:30"
    },
    "sources": [
     {
@@ -70,7 +70,7 @@
     "pct": 2.26,
     "source": "InvestorGain",
     "high": 18.0,
-    "asOf": "2026-12-28T23:37:00+05:30"
+    "asOf": "2026-12-29T13:37:00+05:30"
    }
   },
   {
@@ -96,13 +96,13 @@
    "registrar": "MUFG Intime India Private Limited",
    "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_SFIL.zip",
    "subscription": {
-    "qib": 15.6,
-    "nii": 8.04,
-    "bnii": 11.53,
-    "snii": 1.06,
-    "retail": 0.48,
-    "total": 2.82,
-    "asOf": "2026-12-28T17:00:00+05:30"
+    "qib": 15.74,
+    "nii": 11.72,
+    "bnii": 16.47,
+    "snii": 2.21,
+    "retail": 1.62,
+    "total": 4.69,
+    "asOf": "2026-12-29T13:45:00+05:30"
    },
    "sources": [
     {
@@ -126,11 +126,11 @@
    "cgRead": true,
    "promoterPostPct": 74.9,
    "gmp": {
-    "price": 4.0,
-    "pct": 7.02,
+    "price": 3.0,
+    "pct": 5.26,
     "source": "InvestorGain",
     "high": 4.5,
-    "asOf": "2026-12-28T23:37:00+05:30"
+    "asOf": "2026-12-29T13:37:00+05:30"
    }
   },
   {
@@ -156,13 +156,13 @@
    "registrar": "MUFG Intime India Private Limited",
    "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_OSWALCABLE.zip",
    "subscription": {
-    "qib": 0.17,
-    "nii": 0.41,
-    "bnii": 0.36,
-    "snii": 0.52,
-    "retail": 0.56,
-    "total": 0.42,
-    "asOf": "2026-12-28T17:00:00+05:30"
+    "qib": 0.29,
+    "nii": 1.11,
+    "bnii": 0.9,
+    "snii": 1.52,
+    "retail": 1.29,
+    "total": 0.97,
+    "asOf": "2026-12-29T13:45:00+05:30"
    },
    "sources": [
     {
@@ -189,11 +189,11 @@
    "cgRead": true,
    "promoterPostPct": 75.04,
    "gmp": {
-    "price": 3.0,
-    "pct": 2.83,
+    "price": 2.0,
+    "pct": 1.89,
     "source": "InvestorGain",
     "high": 8.0,
-    "asOf": "2026-12-28T23:37:00+05:30"
+    "asOf": "2026-12-29T13:37:00+05:30"
    }
   },
   {
@@ -218,9 +218,9 @@
    "registrar": "Integrated Registry Management Services Private Limited",
    "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_CONCEPTIA.zip",
    "subscription": {
-    "total": 34.46,
-    "applications": 15696,
-    "asOf": "2026-12-28T17:00:00+05:30"
+    "total": 120.07,
+    "applications": 54110,
+    "asOf": "2026-12-29T13:45:00+05:30"
    },
    "sources": [
     {
@@ -251,7 +251,7 @@
     "pct": 55.56,
     "source": "InvestorGain",
     "high": 50.0,
-    "asOf": "2026-12-28T23:37:00+05:30"
+    "asOf": "2026-12-29T13:37:00+05:30"
    }
   },
   {
@@ -317,7 +317,7 @@
     "pct": 5.63,
     "source": "InvestorGain",
     "high": 15.0,
-    "asOf": "2026-12-28T23:37:00+05:30"
+    "asOf": "2026-12-29T13:37:00+05:30"
    }
   },
   {
@@ -386,7 +386,7 @@
     "pct": 0.51,
     "source": "InvestorGain",
     "high": 27.0,
-    "asOf": "2026-12-28T23:37:00+05:30"
+    "asOf": "2026-12-29T13:37:00+05:30"
    }
   },
   {
@@ -452,7 +452,7 @@
     "pct": 1.47,
     "source": "InvestorGain",
     "high": 7.0,
-    "asOf": "2026-12-28T23:37:00+05:30"
+    "asOf": "2026-12-29T13:37:00+05:30"
    }
   },
   {
@@ -498,7 +498,7 @@
     "pct": 0.0,
     "source": "InvestorGain",
     "high": 0.0,
-    "asOf": "2026-12-28T23:36:00+05:30"
+    "asOf": "2026-12-29T13:37:00+05:30"
    }
   },
   {
@@ -531,6 +531,10 @@
     {
      "label": "NSE public issues",
      "url": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo"
+    },
+    {
+     "label": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/"
     }
    ],
    "allotmentDate": "2026-12-24",
@@ -540,7 +544,9 @@
    "financials": {
     "issuePe": 13.8,
     "ronwPct": 14.8,
-    "source": "Read automatically from the offer document"
+    "source": "Read automatically from the offer document; some figures from Chittorgarh",
+    "patMarginPct": 13.0,
+    "revenueCagrPct": 12.1
    },
    "gmp": {
     "price": 3.0,
@@ -548,7 +554,9 @@
     "source": "InvestorGain",
     "high": 23.0,
     "asOf": "2026-12-28T23:37:00+05:30"
-   }
+   },
+   "promoterPostPct": 71.16,
+   "cgRead": true
   },
   {
    "id": "nse-anjalilab",
