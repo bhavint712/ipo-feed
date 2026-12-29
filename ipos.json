@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-29T17:46:49+05:30",
+ "asOf": "2026-12-30T01:53:30+05:30",
  "isSample": false,
  "source": "NSE and BSE public website data, with gaps filled from chittorgarh.com",
  "market": {
@@ -70,7 +70,7 @@
     "pct": 1.04,
     "source": "InvestorGain",
     "high": 18.0,
-    "asOf": "2026-12-29T17:37:00+05:30"
+    "asOf": "2026-12-29T23:37:00+05:30"
    }
   },
   {
@@ -130,7 +130,7 @@
     "pct": 5.26,
     "source": "InvestorGain",
     "high": 4.5,
-    "asOf": "2026-12-29T17:37:00+05:30"
+    "asOf": "2026-12-29T23:37:00+05:30"
    }
   },
   {
@@ -189,11 +189,11 @@
    "cgRead": true,
    "promoterPostPct": 75.04,
    "gmp": {
-    "price": 2.0,
-    "pct": 1.89,
+    "price": 1.5,
+    "pct": 1.42,
     "source": "InvestorGain",
     "high": 8.0,
-    "asOf": "2026-12-29T17:37:00+05:30"
+    "asOf": "2026-12-29T23:37:00+05:30"
    }
   },
   {
@@ -251,7 +251,7 @@
     "pct": 55.56,
     "source": "InvestorGain",
     "high": 50.0,
-    "asOf": "2026-12-29T17:37:00+05:30"
+    "asOf": "2026-12-29T23:37:00+05:30"
    }
   },
   {
@@ -298,7 +298,7 @@
     "amountCr": 120.0
    },
    "allotmentDate": "2026-12-28",
-   "listingDate": "2026-12-30",
+   "listingDate": "2026-12-31",
    "listingDateEstimated": true,
    "rhpRead": true,
    "financials": {
@@ -317,7 +317,7 @@
     "pct": 7.39,
     "source": "InvestorGain",
     "high": 15.0,
-    "asOf": "2026-12-29T17:37:00+05:30"
+    "asOf": "2026-12-29T23:37:00+05:30"
    }
   },
   {
@@ -367,7 +367,7 @@
     "amountCr": 1508.27
    },
    "allotmentDate": "2026-12-28",
-   "listingDate": "2026-12-30",
+   "listingDate": "2026-12-31",
    "listingDateEstimated": true,
    "rhpRead": true,
    "financials": {
@@ -382,11 +382,11 @@
    "promoterPostPct": 52.11,
    "cgRead": true,
    "gmp": {
-    "price": 0.5,
-    "pct": 0.51,
+    "price": 1.0,
+    "pct": 1.02,
     "source": "InvestorGain",
     "high": 27.0,
-    "asOf": "2026-12-29T17:37:00+05:30"
+    "asOf": "2026-12-29T23:37:00+05:30"
    }
   },
   {
@@ -433,7 +433,7 @@
     "amountCr": 40.39
    },
    "allotmentDate": "2026-12-28",
-   "listingDate": "2026-12-30",
+   "listingDate": "2026-12-31",
    "listingDateEstimated": true,
    "rhpRead": true,
    "financials": {
@@ -452,7 +452,7 @@
     "pct": 2.57,
     "source": "InvestorGain",
     "high": 7.0,
-    "asOf": "2026-12-29T17:37:00+05:30"
+    "asOf": "2026-12-29T23:37:00+05:30"
    }
   },
   {
@@ -498,7 +498,7 @@
     "pct": 0.0,
     "source": "InvestorGain",
     "high": 0.0,
-    "asOf": "2026-12-29T17:33:00+05:30"
+    "asOf": "2026-12-29T23:29:00+05:30"
    }
   },
   {
