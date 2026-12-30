@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-30T13:23:43+05:30",
+ "asOf": "2026-12-30T17:13:53+05:30",
  "isSample": false,
  "source": "NSE and BSE public website data, with gaps filled from chittorgarh.com",
  "market": {
-  "nifty30dPct": -4.01,
-  "indiaVix": 13.34,
+  "nifty30dPct": -4.1,
+  "indiaVix": 13.39,
   "recentListings": 10,
-  "recentPositivePct": 50.0
+  "recentPositivePct": 70.0
  },
  "ipos": [
   {
@@ -33,13 +33,13 @@
    "registrar": "Bigshare Services Private Limited",
    "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_TRANSLINE.zip",
    "subscription": {
-    "qib": 0.97,
-    "nii": 18.6,
-    "bnii": 21.96,
-    "snii": 11.89,
-    "retail": 4.47,
-    "total": 6.5,
-    "asOf": "2026-12-30T13:21:00+05:30"
+    "qib": 1.64,
+    "nii": 36.42,
+    "bnii": 42.58,
+    "snii": 24.11,
+    "retail": 7.85,
+    "total": 12.2,
+    "asOf": "2026-12-30T17:09:00+05:30"
    },
    "sources": [
     {
@@ -66,11 +66,11 @@
    "cgRead": true,
    "promoterPostPct": 52.81,
    "gmp": {
-    "price": 3.0,
-    "pct": 1.04,
+    "price": 1.5,
+    "pct": 0.66,
     "source": "InvestorGain",
     "high": 18.0,
-    "asOf": "2026-12-30T13:02:00+05:30"
+    "asOf": "2026-12-30T17:02:00+05:30"
    }
   },
   {
@@ -96,13 +96,13 @@
    "registrar": "MUFG Intime India Private Limited",
    "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_SFIL.zip",
    "subscription": {
-    "qib": 16.52,
-    "nii": 18.46,
-    "bnii": 23.86,
-    "snii": 7.66,
-    "retail": 4.58,
-    "total": 8.72,
-    "asOf": "2026-12-30T13:21:00+05:30"
+    "qib": 23.03,
+    "nii": 24.68,
+    "bnii": 29.97,
+    "snii": 14.1,
+    "retail": 7.34,
+    "total": 12.51,
+    "asOf": "2026-12-30T17:09:00+05:30"
    },
    "sources": [
     {
@@ -126,11 +126,11 @@
    "cgRead": true,
    "promoterPostPct": 74.9,
    "gmp": {
-    "price": 3.0,
-    "pct": 5.26,
+    "price": 0.0,
+    "pct": 0.0,
     "source": "InvestorGain",
     "high": 4.5,
-    "asOf": "2026-12-30T13:02:00+05:30"
+    "asOf": "2026-12-30T17:02:00+05:30"
    }
   },
   {
@@ -156,13 +156,13 @@
    "registrar": "MUFG Intime India Private Limited",
    "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_OSWALCABLE.zip",
    "subscription": {
-    "qib": 0.49,
-    "nii": 5.36,
-    "bnii": 4.87,
-    "snii": 6.35,
-    "retail": 3.12,
-    "total": 2.87,
-    "asOf": "2026-12-30T13:21:00+05:30"
+    "qib": 1.44,
+    "nii": 14.01,
+    "bnii": 14.3,
+    "snii": 13.43,
+    "retail": 4.89,
+    "total": 5.89,
+    "asOf": "2026-12-30T17:09:00+05:30"
    },
    "sources": [
     {
@@ -189,11 +189,11 @@
    "cgRead": true,
    "promoterPostPct": 75.04,
    "gmp": {
-    "price": 1.5,
-    "pct": 1.42,
+    "price": 0.5,
+    "pct": 0.66,
     "source": "InvestorGain",
     "high": 8.0,
-    "asOf": "2026-12-30T13:02:00+05:30"
+    "asOf": "2026-12-30T17:02:00+05:30"
    }
   },
   {
@@ -218,9 +218,9 @@
    "registrar": "Integrated Registry Management Services Private Limited",
    "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_CONCEPTIA.zip",
    "subscription": {
-    "total": 516.44,
-    "applications": 213771,
-    "asOf": "2026-12-30T13:21:00+05:30"
+    "total": 964.43,
+    "applications": 364019,
+    "asOf": "2026-12-30T17:09:00+05:30"
    },
    "sources": [
     {
@@ -251,7 +251,7 @@
     "pct": 55.56,
     "source": "InvestorGain",
     "high": 50.0,
-    "asOf": "2026-12-30T13:02:00+05:30"
+    "asOf": "2026-12-30T17:02:00+05:30"
    }
   },
   {
@@ -318,6 +318,10 @@
     "source": "InvestorGain",
     "high": 15.0,
     "asOf": "2026-12-29T23:37:00+05:30"
+   },
+   "listing": {
+    "listPrice": 153.0,
+    "closePrice": 143.38
    }
   },
   {
@@ -387,6 +391,10 @@
     "source": "InvestorGain",
     "high": 27.0,
     "asOf": "2026-12-29T23:37:00+05:30"
+   },
+   "listing": {
+    "listPrice": 105.0,
+    "closePrice": 97.11
    }
   },
   {
@@ -453,6 +461,10 @@
     "source": "InvestorGain",
     "high": 7.0,
     "asOf": "2026-12-29T23:37:00+05:30"
+   },
+   "listing": {
+    "listPrice": 138.99,
+    "closePrice": 132.21
    }
   },
   {
