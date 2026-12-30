@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-30T03:19:34+05:30",
+ "asOf": "2026-12-30T13:23:43+05:30",
  "isSample": false,
  "source": "NSE and BSE public website data, with gaps filled from chittorgarh.com",
  "market": {
-  "nifty30dPct": -1.3,
-  "indiaVix": 13.1,
+  "nifty30dPct": -4.01,
+  "indiaVix": 13.34,
   "recentListings": 10,
   "recentPositivePct": 50.0
  },
@@ -33,13 +33,13 @@
    "registrar": "Bigshare Services Private Limited",
    "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_TRANSLINE.zip",
    "subscription": {
-    "qib": 0.79,
-    "nii": 9.12,
-    "bnii": 11.41,
-    "snii": 4.54,
-    "retail": 2.24,
-    "total": 3.3,
-    "asOf": "2026-12-29T17:00:00+05:30"
+    "qib": 0.97,
+    "nii": 18.6,
+    "bnii": 21.96,
+    "snii": 11.89,
+    "retail": 4.47,
+    "total": 6.5,
+    "asOf": "2026-12-30T13:21:00+05:30"
    },
    "sources": [
     {
@@ -70,7 +70,7 @@
     "pct": 1.04,
     "source": "InvestorGain",
     "high": 18.0,
-    "asOf": "2026-12-29T23:37:00+05:30"
+    "asOf": "2026-12-30T13:02:00+05:30"
    }
   },
   {
@@ -96,13 +96,13 @@
    "registrar": "MUFG Intime India Private Limited",
    "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_SFIL.zip",
    "subscription": {
-    "qib": 15.81,
-    "nii": 13.84,
-    "bnii": 19.22,
-    "snii": 3.08,
-    "retail": 2.21,
-    "total": 5.71,
-    "asOf": "2026-12-29T17:00:00+05:30"
+    "qib": 16.52,
+    "nii": 18.46,
+    "bnii": 23.86,
+    "snii": 7.66,
+    "retail": 4.58,
+    "total": 8.72,
+    "asOf": "2026-12-30T13:21:00+05:30"
    },
    "sources": [
     {
@@ -130,7 +130,7 @@
     "pct": 5.26,
     "source": "InvestorGain",
     "high": 4.5,
-    "asOf": "2026-12-29T23:37:00+05:30"
+    "asOf": "2026-12-30T13:02:00+05:30"
    }
   },
   {
@@ -156,13 +156,13 @@
    "registrar": "MUFG Intime India Private Limited",
    "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_OSWALCABLE.zip",
    "subscription": {
-    "qib": 0.46,
-    "nii": 1.74,
-    "bnii": 1.46,
-    "snii": 2.3,
-    "retail": 1.67,
-    "total": 1.35,
-    "asOf": "2026-12-29T17:00:00+05:30"
+    "qib": 0.49,
+    "nii": 5.36,
+    "bnii": 4.87,
+    "snii": 6.35,
+    "retail": 3.12,
+    "total": 2.87,
+    "asOf": "2026-12-30T13:21:00+05:30"
    },
    "sources": [
     {
@@ -193,7 +193,7 @@
     "pct": 1.42,
     "source": "InvestorGain",
     "high": 8.0,
-    "asOf": "2026-12-29T23:37:00+05:30"
+    "asOf": "2026-12-30T13:02:00+05:30"
    }
   },
   {
@@ -218,9 +218,9 @@
    "registrar": "Integrated Registry Management Services Private Limited",
    "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_CONCEPTIA.zip",
    "subscription": {
-    "total": 180.66,
-    "applications": 79697,
-    "asOf": "2026-12-29T17:00:00+05:30"
+    "total": 516.44,
+    "applications": 213771,
+    "asOf": "2026-12-30T13:21:00+05:30"
    },
    "sources": [
     {
@@ -251,7 +251,7 @@
     "pct": 55.56,
     "source": "InvestorGain",
     "high": 50.0,
-    "asOf": "2026-12-29T23:37:00+05:30"
+    "asOf": "2026-12-30T13:02:00+05:30"
    }
   },
   {
@@ -298,8 +298,8 @@
     "amountCr": 120.0
    },
    "allotmentDate": "2026-12-28",
-   "listingDate": "2026-12-31",
-   "listingDateEstimated": true,
+   "listingDate": "2026-12-30",
+   "listingDateEstimated": false,
    "rhpRead": true,
    "financials": {
     "issuePe": 15.5,
@@ -367,8 +367,8 @@
     "amountCr": 1508.27
    },
    "allotmentDate": "2026-12-28",
-   "listingDate": "2026-12-31",
-   "listingDateEstimated": true,
+   "listingDate": "2026-12-30",
+   "listingDateEstimated": false,
    "rhpRead": true,
    "financials": {
     "issuePe": 200.0,
@@ -433,8 +433,8 @@
     "amountCr": 40.39
    },
    "allotmentDate": "2026-12-28",
-   "listingDate": "2026-12-31",
-   "listingDateEstimated": true,
+   "listingDate": "2026-12-30",
+   "listingDateEstimated": false,
    "rhpRead": true,
    "financials": {
     "issuePe": 16.4,
