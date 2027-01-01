@@ -1,15 +1,55 @@
 {
  "schemaVersion": 1,
- "asOf": "2027-01-01T02:53:04+05:30",
+ "asOf": "2027-01-01T13:43:16+05:30",
  "isSample": false,
  "source": "NSE and BSE public website data, with gaps filled from chittorgarh.com",
  "market": {
-  "nifty30dPct": -3.21,
-  "indiaVix": 13.37,
+  "nifty30dPct": -2.32,
+  "indiaVix": 13.36,
   "recentListings": 10,
   "recentPositivePct": 70.0
  },
  "ipos": [
+  {
+   "id": "cg-3285",
+   "name": "Nexa Defence (I)",
+   "segment": "sme",
+   "exchanges": [
+    "NSE SME"
+   ],
+   "listingDateEstimated": true,
+   "sources": [
+    {
+     "label": "Chittorgarh",
+     "url": "https://www.chittorgarh.com/ipo/nexa-defence-ipo/3285/"
+    }
+   ],
+   "openDate": "2027-01-07",
+   "closeDate": "2027-01-11",
+   "allotmentDate": "2027-01-12",
+   "listingDate": "2027-01-14",
+   "priceMin": 119.0,
+   "priceMax": 125.0,
+   "lotSize": 1000,
+   "issueSizeCr": 42.05,
+   "freshIssueCr": 42.05,
+   "ofsCr": 0.0,
+   "promoterPostPct": 66.06,
+   "financials": {
+    "ronwPct": 65.48,
+    "debtToEquity": 0.03,
+    "patMarginPct": 15.83,
+    "issuePe": 22.4,
+    "source": "From Chittorgarh"
+   },
+   "gmp": {
+    "price": 0.0,
+    "pct": 0.0,
+    "source": "InvestorGain",
+    "high": 0.0,
+    "asOf": "2027-01-01T12:56:00+05:30"
+   }
+  },
   {
    "id": "nse-transline",
    "symbol": "TRANSLINE",
@@ -67,10 +107,10 @@
    "promoterPostPct": 52.81,
    "gmp": {
     "price": 1.5,
-    "pct": 0.66,
+    "pct": 0.57,
     "source": "InvestorGain",
     "high": 18.0,
-    "asOf": "2026-12-31T23:37:00+05:30"
+    "asOf": "2027-01-01T13:02:00+05:30"
    }
   },
   {
@@ -130,7 +170,7 @@
     "pct": 0.0,
     "source": "InvestorGain",
     "high": 4.5,
-    "asOf": "2026-12-31T23:37:00+05:30"
+    "asOf": "2027-01-01T13:02:00+05:30"
    }
   },
   {
@@ -193,7 +233,7 @@
     "pct": 2.36,
     "source": "InvestorGain",
     "high": 8.0,
-    "asOf": "2026-12-31T23:37:00+05:30"
+    "asOf": "2027-01-01T13:02:00+05:30"
    }
   },
   {
@@ -251,7 +291,7 @@
     "pct": 64.2,
     "source": "InvestorGain",
     "high": 52.0,
-    "asOf": "2026-12-31T23:37:00+05:30"
+    "asOf": "2027-01-01T13:02:00+05:30"
    }
   },
   {
